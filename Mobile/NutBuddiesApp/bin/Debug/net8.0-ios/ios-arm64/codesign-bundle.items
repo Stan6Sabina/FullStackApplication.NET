@@ -1,0 +1,18 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <_CodesignBundle Include="NutBuddiesApp.app">
+      <CodesignSigningKey>7C1B8DBD7B4BF03BB3DB582BFE2B9BE02A415171</CodesignSigningKey>
+      <CodesignEntitlements>/Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/obj/Debug/net8.0-ios/ios-arm64/Entitlements.xcent</CodesignEntitlements>
+      <CodesignUseSecureTimestamp></CodesignUseSecureTimestamp>
+      <CodesignAllocate>/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/codesign_allocate</CodesignAllocate>
+      <RequireCodeSigning>true</RequireCodeSigning>
+      <CodesignExtraArgs></CodesignExtraArgs>
+      <CodesignResourceRules></CodesignResourceRules>
+      <CodesignDisableTimestamp>true</CodesignDisableTimestamp>
+      <CodesignKeychain></CodesignKeychain>
+      <CodesignUseHardenedRuntime></CodesignUseHardenedRuntime>
+      <SourceProjectPath>/Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp</SourceProjectPath>
+    </_CodesignBundle>
+  </ItemGroup>
+</Project>

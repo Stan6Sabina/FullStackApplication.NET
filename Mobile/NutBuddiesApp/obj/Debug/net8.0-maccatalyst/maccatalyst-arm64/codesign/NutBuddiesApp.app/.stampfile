@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign - --entitlements /Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/obj/Debug/net8.0-maccatalyst/maccatalyst-arm64/Entitlements.xcent /Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/bin/Debug/net8.0-maccatalyst/maccatalyst-arm64/NutBuddiesApp.app

@@ -1,0 +1,77 @@
+is_global = true
+build_property.EnableAotAnalyzer = 
+build_property.EnableSingleFileAnalyzer = 
+build_property.EnableTrimAnalyzer = false
+build_property.IncludeAllContentForSelfExtract = 
+build_property.TargetFramework = net8.0-maccatalyst
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = 
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = false
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = NutBuddiesApp
+build_property.ProjectDir = /Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+
+[/Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/App.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NutBuddiesApp.App.xaml
+build_metadata.AdditionalFiles.TargetPath = App.xaml
+build_metadata.AdditionalFiles.RelativePath = App.xaml
+
+[/Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/AppShell.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NutBuddiesApp.AppShell.xaml
+build_metadata.AdditionalFiles.TargetPath = AppShell.xaml
+build_metadata.AdditionalFiles.RelativePath = AppShell.xaml
+
+[/Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/Resources/Styles/Colors.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NutBuddiesApp.Resources.Styles.Colors.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources/Styles/Colors.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources/Styles/Colors.xaml
+
+[/Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/Resources/Styles/Styles.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NutBuddiesApp.Resources.Styles.Styles.xaml
+build_metadata.AdditionalFiles.TargetPath = Resources/Styles/Styles.xaml
+build_metadata.AdditionalFiles.RelativePath = Resources/Styles/Styles.xaml
+
+[/Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/Views/AddReviewPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NutBuddiesApp.Views.AddReviewPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/AddReviewPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/AddReviewPage.xaml
+
+[/Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/Views/CartPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NutBuddiesApp.Views.CartPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/CartPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/CartPage.xaml
+
+[/Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/Views/LoginPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NutBuddiesApp.Views.LoginPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/LoginPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/LoginPage.xaml
+
+[/Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/Views/ProductDetailsPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NutBuddiesApp.Views.ProductDetailsPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/ProductDetailsPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/ProductDetailsPage.xaml
+
+[/Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/Views/ProductsPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NutBuddiesApp.Views.ProductsPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/ProductsPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/ProductsPage.xaml
+
+[/Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/Views/StartPage.xaml]
+build_metadata.AdditionalFiles.GenKind = Xaml
+build_metadata.AdditionalFiles.ManifestResourceName = NutBuddiesApp.Views.StartPage.xaml
+build_metadata.AdditionalFiles.TargetPath = Views/StartPage.xaml
+build_metadata.AdditionalFiles.RelativePath = Views/StartPage.xaml

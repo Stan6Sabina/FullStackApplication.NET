@@ -1,0 +1,1 @@
+-v --force --timestamp=none --sign 7C1B8DBD7B4BF03BB3DB582BFE2B9BE02A415171 --entitlements /Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/obj/Debug/net8.0-ios/ios-arm64/Entitlements.xcent /Users/sabinastan/Documents/Work/Facultate/Medii/NutBuddiesApp/NutBuddiesApp/bin/Debug/net8.0-ios/ios-arm64/NutBuddiesApp.app

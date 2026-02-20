@@ -1,0 +1,52 @@
+@page
+@model Proiect.Pages.OrderItems.IndexModel
+
+@{
+    ViewData["Title"] = "Order Items";
+}
+
+<h1>Order Items</h1>
+
+<p>
+    <a asp-page="Create">Create New</a>
+</p>
+<table class="table">
+    <thead>
+        <tr>
+            <th>
+                Quantity
+            </th>
+            <th>
+                Total
+            </th>
+            <th>
+                Order
+            </th>
+            <th>
+                Product
+            </th>
+            <th></th>
+        </tr>
+    </thead>
+    <tbody>
+@foreach (var item in Model.Rows) {
+        <tr>
+            <td>
+                @item.TotalQuantity
+            </td>
+            <td>
+                @item.TotalAmount.ToString("0.00")
+            </td>
+            <td>
+                @item.CustomerName
+            </td>
+            <td>
+                @item.Products
+            </td>
+            <td>
+                <a asp-page="/Orders/Details" asp-route-id="@item.OrderId">Details</a>
+            </td>
+        </tr>
+}
+    </tbody>
+</table>
